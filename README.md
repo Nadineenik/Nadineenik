@@ -41,13 +41,22 @@ I enjoy building mobile applications, exploring software architecture, and conne
 
 ### 01. FinPlanAI — Digital Twin for Personal Finance
 
-**Master's Thesis Project · Private Repository**
+<sub>Master's Thesis Project · Private Repository</sub>
 
 An intelligent personal finance application built around the concept of a digital twin of financial behaviour.
 
 The project explores how personal financial data, predictive analytics, and intelligent insights can be combined to help users understand their spending patterns and make more informed financial decisions.
 
-**Tech Stack:** Kotlin · Jetpack Compose · Material 3 · MVVM · Clean Architecture · Firebase · Hilt · DataStore
+**Technologies**
+
+<p>
+<img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" />
+<img src="https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white" />
+<img src="https://img.shields.io/badge/Material%203-6750A4?style=for-the-badge&logo=materialdesign&logoColor=white" />
+<img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" />
+<img src="https://img.shields.io/badge/Hilt-173F35?style=for-the-badge" />
+<img src="https://img.shields.io/badge/DataStore-315A4A?style=for-the-badge" />
+</p>
 
 ---
 
@@ -57,7 +66,15 @@ An Android application that helps students find, organize, and access educationa
 
 Features include material search, detailed views, favourites, recommendations, and user profile functionality.
 
-**Tech Stack:** Kotlin · Jetpack Compose · MVVM · Room · REST API
+**Technologies**
+
+<p>
+<img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" />
+<img src="https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white" />
+<img src="https://img.shields.io/badge/Room-315A4A?style=for-the-badge" />
+<img src="https://img.shields.io/badge/REST%20API-173F35?style=for-the-badge" />
+<img src="https://img.shields.io/badge/MVVM-D8B978?style=for-the-badge&logoColor=173F35" />
+</p>
 
 <div align="left">
 <a href="https://github.com/Nadineenik/StudentSearchMaterial">
@@ -73,7 +90,15 @@ A backend-oriented project focused on service separation and application archite
 
 Includes functionality around shopping cart management, favourites, and API client integration.
 
-**Tech Stack:** C# · .NET · Backend Development · Service Architecture
+**Technologies**
+
+<p>
+<img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white" />
+<img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
+<img src="https://img.shields.io/badge/Backend-173F35?style=for-the-badge" />
+<img src="https://img.shields.io/badge/REST%20API-315A4A?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Service%20Architecture-D8B978?style=for-the-badge" />
+</p>
 
 <div align="left">
 <a href="https://github.com/Nadineenik/RabbitStore">
