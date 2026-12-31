@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:173F35,50:315A4A,100:D8B978&height=190&section=header&text=Nadezhda%20Nikolaeva&fontSize=42&fontColor=F7F1E5&fontAlignY=38&desc=Android%20%26%20Kotlin%20Developer%20%7C%20Mobile%20%26%20Cloud%20Technologies&descSize=15&descAlignY=60&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=173F35&height=180&section=header&text=Nadezhda%20Nikolaeva&fontSize=42&fontColor=F7F1E5" width="100%" />
 
 <a href="https://github.com/Nadineenik">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=D8B978&center=true&vCenter=true&width=600&lines=Building+mobile+experiences+with+Kotlin;Exploring+AI%2C+Cloud+%26+Software+Architecture;Turning+ideas+into+working+products" alt="Typing SVG" />
