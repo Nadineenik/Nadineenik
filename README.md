@@ -2,20 +2,20 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=173F35&height=180&section=header&text=Nadezhda%20Nikolaeva&fontSize=42&fontColor=F7F1E5" width="100%" />
 
-<a href="https://github.com/Nadineenik">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=D8B978&center=true&vCenter=true&width=600&lines=Building+mobile+experiences+with+Kotlin;Exploring+AI%2C+Cloud+%26+Software+Architecture;Turning+ideas+into+working+products" alt="Typing SVG" />
-</a>
+<h3>Android & Kotlin Developer · Mobile & Cloud Technologies</h3>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3000&pause=1000&color=D8B978&center=true&vCenter=true&width=600&lines=Building+mobile+experiences+with+Kotlin;Exploring+AI%2C+Cloud+%26+Software+Architecture;Turning+ideas+into+working+products" alt="Typing SVG" />
 
 <br/>
 
 <a href="https://github.com/Nadineenik">
-  <img src="https://img.shields.io/badge/GitHub-Nadineenik-173F35?style=for-the-badge&logo=github&logoColor=F7F1E5" />
+<img src="https://img.shields.io/badge/GITHUB-NADINEENIK-173F35?style=for-the-badge&logo=github&logoColor=F7F1E5" />
 </a>
 <a href="https://linkedin.com/in/nadineenik">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-D8B978?style=for-the-badge&logo=linkedin&logoColor=173F35" />
+<img src="https://img.shields.io/badge/LINKEDIN-CONNECT-D8B978?style=for-the-badge&logo=linkedin&logoColor=173F35" />
 </a>
 <a href="https://t.me/Nadine_UK">
-  <img src="https://img.shields.io/badge/Telegram-Contact-315A4A?style=for-the-badge&logo=telegram&logoColor=F7F1E5" />
+<img src="https://img.shields.io/badge/TELEGRAM-CONTACT-315A4A?style=for-the-badge&logo=telegram&logoColor=F7F1E5" />
 </a>
 
 </div>
@@ -35,84 +35,107 @@ I enjoy building mobile applications, exploring software architecture, and conne
 - 🌍 International academic experience, including an exchange semester in China.
 - 🧩 Technology mentor, helping student teams with architecture and code reviews.
 
+---
+
 ## Featured Projects
 
-### 1. FinPlanAI — Digital Twin for Personal Finance
+### 01. FinPlanAI — Digital Twin for Personal Finance
 
-**Master's thesis project · Private Repository**
+**Master's Thesis Project · Private Repository**
 
-An intelligent personal finance application designed around the concept of a digital twin of financial behaviour.
+An intelligent personal finance application built around the concept of a digital twin of financial behaviour.
 
 The project explores how personal financial data, predictive analytics, and intelligent insights can be combined to help users understand their spending patterns and make more informed financial decisions.
 
-**Tech:** Kotlin · Jetpack Compose · Material 3 · MVVM · Clean Architecture · Firebase · Hilt · DataStore
+**Tech Stack:** Kotlin · Jetpack Compose · Material 3 · MVVM · Clean Architecture · Firebase · Hilt · DataStore
 
-### 2. Student Materials Search
+---
+
+### 02. Student Materials Search
 
 An Android application that helps students find, organize, and access educational materials.
 
 Features include material search, detailed views, favourites, recommendations, and user profile functionality.
 
-**Tech:** Kotlin · Jetpack Compose · MVVM · Room · REST API
+**Tech Stack:** Kotlin · Jetpack Compose · MVVM · Room · REST API
 
-[View repository](https://github.com/Nadineenik/StudentSearchMaterial)
+<div align="left">
+<a href="https://github.com/Nadineenik/StudentSearchMaterial">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-173F35?style=for-the-badge&logo=github&logoColor=F7F1E5" alt="View Student Materials Search repository" />
+</a>
+</div>
 
-### 3. RabbitStore
+---
+
+### 03. RabbitStore
 
 A backend-oriented project focused on service separation and application architecture.
 
 Includes functionality around shopping cart management, favourites, and API client integration.
 
-**Tech:** C# · .NET · Backend Development · Service Architecture
+**Tech Stack:** C# · .NET · Backend Development · Service Architecture
 
-[View repository](https://github.com/Nadineenik/RabbitStore)
+<div align="left">
+<a href="https://github.com/Nadineenik/RabbitStore">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-D8B978?style=for-the-badge&logo=github&logoColor=173F35" alt="View RabbitStore repository" />
+</a>
+</div>
 
 ---
 
 ## 30 Days of Christmas Coding
 
-A personal development challenge: **30 days · 30 projects · consistent building.**
+**30 days · 30 projects · Consistent building.**
+
+A personal development challenge: one project every day throughout December.
 
 A month-long journey of creating Android, Kotlin Multiplatform, and desktop applications — experimenting with interfaces, architecture, APIs, and different technologies.
 
-### Selected highlights
+### Selected Highlights
 
 | Project | Description |
 |---|---|
 | 🎄 Advent Calendar | Interactive Christmas calendar built with Jetpack Compose and Room |
 | 🎅 Secret Santa | Kotlin Multiplatform application for Android and Desktop |
-| 🌲 Procedural Christmas Tree | Customizable tree with procedural generation |
-| 🎁 Gift Wrap Designer | Gift-wrapping studio with previews and export functionality |
+| 🌲 Procedural Christmas Tree | Customizable Christmas tree with procedural generation |
+| 🎁 Gift Wrap Designer | Gift-wrapping studio with live previews and export functionality |
 | ❄️ Christmas Magic Desktop Manager | Interactive Windows desktop overlay built with Electron |
 | 🔌 Christmas API Explorer | Mobile API exploration tool inspired by Postman |
 
-Explore all my projects in the [GitHub repositories](https://github.com/Nadineenik?tab=repositories).
+<div align="center">
+<a href="https://github.com/Nadineenik?tab=repositories">
+<img src="https://img.shields.io/badge/EXPLORE%20ALL%20PROJECTS-315A4A?style=for-the-badge&logo=github&logoColor=F7F1E5" alt="Explore all GitHub repositories" />
+</a>
+</div>
 
 ---
 
 ## Tech Stack
 
 ### Mobile Development
+
 <p>
 <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" />
 <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" />
-<img src="https://img.shields.io/badge/Jetpack_Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white" />
-<img src="https://img.shields.io/badge/Material_3-6750A4?style=for-the-badge&logo=materialdesign&logoColor=white" />
-<img src="https://img.shields.io/badge/Kotlin_Multiplatform-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" />
+<img src="https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white" />
+<img src="https://img.shields.io/badge/Material%203-6750A4?style=for-the-badge&logo=materialdesign&logoColor=white" />
+<img src="https://img.shields.io/badge/Kotlin%20Multiplatform-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" />
 </p>
 
-### Architecture & Backend
+### Backend & Architecture
+
 <p>
 <img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white" />
 <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
 <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" />
 <img src="https://img.shields.io/badge/Room-315A4A?style=for-the-badge" />
-<img src="https://img.shields.io/badge/REST_API-173F35?style=for-the-badge" />
+<img src="https://img.shields.io/badge/REST%20API-173F35?style=for-the-badge" />
 </p>
 
-### Tools & Technologies
+### Tools
+
 <p>
-<img src="https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white" />
+<img src="https://img.shields.io/badge/Android%20Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white" />
 <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 <img src="https://img.shields.io/badge/Gradle-02303A?style=for-the-badge&logo=gradle&logoColor=white" />
@@ -124,15 +147,18 @@ Explore all my projects in the [GitHub repositories](https://github.com/Nadineen
 
 ## Education
 
-**ITMO University**  
+**ITMO University**
+
 Master's Degree · Mobile & Cloud Technologies  
 Currently studying
 
-**Don State Technical University**  
+**Don State Technical University**
+
 Bachelor's Degree · Software Engineering  
 Graduated
 
-**Shandong Jiaotong University, China**  
+**Shandong Jiaotong University, China**
+
 International Exchange Semester
 
 ---
@@ -167,7 +193,7 @@ International Exchange Semester
 
 <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Nadineenik&theme=github_dark" alt="Most used languages" />
 
-<br/>
+<br/><br/>
 
 <img src="https://streak-stats.demolab.com?user=Nadineenik&theme=dark&background=173F35&ring=D8B978&fire=D8B978&currStreakLabel=F7F1E5&sideLabels=F7F1E5&dates=A8B9A5&hide_border=true" alt="GitHub streak statistics" />
 
@@ -185,15 +211,20 @@ I believe curiosity and consistency are just as important in engineering as tech
 
 ## Let's Connect
 
-<p align="center">
-<a href="https://linkedin.com/in/nadineenik">LinkedIn</a> ·
-<a href="https://t.me/Nadine_UK">Telegram</a> ·
-<a href="mailto:blatetwo@gmail.com">Email</a> ·
-<a href="https://github.com/Nadineenik">GitHub</a>
-</p>
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:173F35,50:315A4A,100:D8B978&height=110&section=footer" width="100%" />
+<a href="https://linkedin.com/in/nadineenik">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-D8B978?style=for-the-badge&logo=linkedin&logoColor=173F35" />
+</a>
+<a href="https://t.me/Nadine_UK">
+<img src="https://img.shields.io/badge/Telegram-Contact-315A4A?style=for-the-badge&logo=telegram&logoColor=F7F1E5" />
+</a>
+<a href="mailto:blatetwo@gmail.com">
+<img src="https://img.shields.io/badge/Email-Get%20in%20touch-173F35?style=for-the-badge&logo=gmail&logoColor=F7F1E5" />
+</a>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=173F35&height=110&section=footer" width="100%" />
 
 </div>
