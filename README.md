@@ -1,4 +1,3 @@
-```html
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:173F35,50:315A4A,100:D8B978&height=190&section=header&text=Nadezhda%20Nikolaeva&fontSize=42&fontColor=F7F1E5&fontAlignY=38&desc=Android%20%26%20Kotlin%20Developer%20%7C%20Mobile%20%26%20Cloud%20Technologies&descSize=15&descAlignY=60&animation=fadeIn" width="100%" />
@@ -198,4 +197,3 @@ I believe curiosity and consistency are just as important in engineering as tech
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:173F35,50:315A4A,100:D8B978&height=110&section=footer" width="100%" />
 
 </div>
-```
